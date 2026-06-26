@@ -1,0 +1,62 @@
+{
+  "col": {
+    "keyId": "Key ID",
+    "keyAlias": "Key Alias",
+    "status": "Status",
+    "secretKey": "Secret Key",
+    "team": "Team",
+    "organization": "Organization",
+    "createdAt": "Created At",
+    "createdBy": "Created By",
+    "updatedAt": "Updated At",
+    "expires": "Expires",
+    "spendUsd": "Spend (USD)",
+    "budgetUsd": "Budget (USD)",
+    "budgetReset": "Budget Reset",
+    "models": "Models",
+    "rateLimits": "Rate Limits"
+  },
+  "status": {
+    "active": "Active",
+    "blocked": "Blocked",
+    "blockedScimReason": "Blocked by SCIM (external identity provider deactivated or deleted the owning user).",
+    "blockedReason": "Blocked. Requests using this key will be rejected with 401."
+  },
+  "allProxyModels": "All Proxy Models",
+  "moreModels_one": "+{{count}} more model",
+  "moreModels_other": "+{{count}} more models",
+  "pager": {
+    "showingResults": "Showing {{start}} - {{end}} of {{total}} results",
+    "fetchTitle": "Fetch data",
+    "fetching": "Fetching",
+    "fetch": "Fetch",
+    "pageOf": "Page {{page}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "empty": {
+    "loading": "🚅 Loading keys...",
+    "none": "No keys found"
+  },
+  "fallback": {
+    "never": "Never",
+    "unknown": "Unknown",
+    "unlimited": "Unlimited"
+  },
+  "spend": "Spend",
+  "deleteKey": {
+    "title": "Delete Key",
+    "alert": "This action is irreversible and will immediately revoke access for any applications using this key.",
+    "message": "Are you sure you want to delete this Virtual Key?",
+    "infoTitle": "Key Information",
+    "teamIdLabel": "Team ID"
+  },
+  "reset": {
+    "title": "Reset Key Spend",
+    "ok": "Reset",
+    "confirm": "Reset spend for <strong>{{name}}</strong> to <strong>$0</strong>?",
+    "thisKey": "this key",
+    "currentLabel": "Current spend: ",
+    "note": ". Spend history is preserved in logs. This resets the current period spend counter, the same as an automatic budget reset."
+  }
+}
